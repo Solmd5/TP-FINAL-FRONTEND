@@ -1,0 +1,18 @@
+div.cards{    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    padding: 0 10px;}
+
+.card{    background-color: #1d71a0;
+    border-radius: 8px;
+    padding: 16px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 40vw;
+    margin: 10px auto;
+    color: white;}
+
+.card img{    width: 100%;  
+    border-radius: 8px;}
+
+main p {text-align: center;} 
